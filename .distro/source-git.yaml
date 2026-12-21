@@ -1,9 +1,11 @@
-upstream_project_url: git@github.com:openssh/openssh-portable.git
+upstream_project_url: https://github.com/openssh/openssh-portable.git
 upstream_ref: V_10_2_P1
 downstream_package_name: openssh
 specfile_path: .distro/openssh.spec
 patch_generation_ignore_paths:
 - .distro
+- .copr
+- .gitignore
 patch_generation_patch_id_digits: 4
 sync_changelog: true
 files_to_sync:

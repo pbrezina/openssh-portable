@@ -34,6 +34,7 @@ ssh-sk-helper
 sshd
 sshd-session
 sshd-auth
+!.copr/Makefile
 !regress/misc/**/Makefile
 !regress/unittests/**/Makefile
 tags
